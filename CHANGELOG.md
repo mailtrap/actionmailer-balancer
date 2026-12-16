@@ -1,3 +1,18 @@
+## [1.3.1] - 2026-12-16
+
+<!-- Release notes generated using configuration in .github/release.yml at main -->
+
+## What's Changed
+### Dependencies
+* Bump the minor-and-patch group with 5 updates by @dependabot[bot] in https://github.com/mailtrap/actionmailer-balancer/pull/75
+* Bump actions/checkout from 3 to 7 in the actions group by @dependabot[bot] in https://github.com/mailtrap/actionmailer-balancer/pull/74
+* Bump rack from 3.2.8 to 3.2.9 in the security group across 1 directory by @dependabot[bot] in https://github.com/mailtrap/actionmailer-balancer/pull/76
+* Bump the minor-and-patch group with 2 updates by @dependabot[bot] in https://github.com/mailtrap/actionmailer-balancer/pull/77
+* Bump rubygems/configure-rubygems-credentials from 2.1.0 to 2.2.0 in the actions group by @dependabot[bot] in https://github.com/mailtrap/actionmailer-balancer/pull/78
+
+
+**Full Changelog**: https://github.com/mailtrap/actionmailer-balancer/compare/v1.3.0...v1.3.1
+
 ## [1.3.0] - 2026-11-19
 
 ## What's Changed
